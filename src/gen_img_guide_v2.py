@@ -25,10 +25,10 @@ rFonts.set(qn('w:eastAsia'), '宋体')
 rFonts.set(qn('w:hAnsi'), '宋体')
 rFonts.set(qn('w:cs'), '宋体')
 
-def add(text, bold=False):
+def add(text="", bold=False):
     if not text.strip():
-        p = doc.add_paragraph()
-        return p
+        doc.add_paragraph()
+        return
     p = doc.add_paragraph()
     run = p.add_run(text)
     run.bold = bold
