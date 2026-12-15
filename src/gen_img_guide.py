@@ -191,8 +191,8 @@ for i, (title, content) in enumerate(tables, 1):
 # 最后给个总览说明
 doc.add_page_break()
 h("三、快速对照", size=15)
-line("下面两行是报告里所有需要插图片/表格的位置标记。在 Word 里按 Ctrl+F 搜索【图片：】"
-     "或【表格：】就能一个不漏地找到。标记里写的"【图片：插入 图X xxx】，"
+line("下面两行是报告里所有需要插图片/表格的位置标记。在 Word 里按 Ctrl+F 搜索「【图片：】」"
+     "或「【表格：】」就能一个不漏地找到。标记里写的 \"【图片：插入 图X xxx】\"，"
      "对应上面清单里编号 X 的那一项。")
 doc.add_paragraph()
 
