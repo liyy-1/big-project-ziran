@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+~$*
+
+# Data / HF cache
+.cache/
+huggingface/
+*.csv  # 数据集文件
+
+# Outputs (可选项，这里保留结果一起上传)
+# outputs/*.png outputs/*.json
+
+# Models
+*.pt
+*.pth
+*.ckpt

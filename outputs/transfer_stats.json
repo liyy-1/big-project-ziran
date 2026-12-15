@@ -1,0 +1,14 @@
+{
+  "transfer_train": {
+    "n_samples": 104743,
+    "n_missing": 0,
+    "avg_q_len": 58.5,
+    "avg_a_len": 165.6
+  },
+  "transfer_test": {
+    "n_samples": 5463,
+    "n_missing": 0,
+    "avg_q_len": 58.9,
+    "avg_a_len": 171.2
+  }
+}

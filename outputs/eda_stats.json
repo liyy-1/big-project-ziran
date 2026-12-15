@@ -1,0 +1,19 @@
+{
+  "label_order": [
+    "Ambivalent",
+    "Clear Non-Reply",
+    "Clear Reply"
+  ],
+  "train": {
+    "n_samples": 3448,
+    "n_missing": 0,
+    "avg_q_len": 84.5,
+    "avg_a_len": 1663.3
+  },
+  "test": {
+    "n_samples": 308,
+    "n_missing": 0,
+    "avg_q_len": 88.5,
+    "avg_a_len": 1856.3
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "difficulty_ranking_f1_asc": [
+    {
+      "evasion": "Partial/half-answer",
+      "f1_mean": 0.0705,
+      "support_mean": 15
+    },
+    {
+      "evasion": "General",
+      "f1_mean": 0.2016,
+      "support_mean": 77
+    },
+    {
+      "evasion": "Deflection",
+      "f1_mean": 0.2231,
+      "support_mean": 97
+    },
+    {
+      "evasion": "Declining to answer",
+      "f1_mean": 0.2771,
+      "support_mean": 76
+    },
+    {
+      "evasion": "Dodging",
+      "f1_mean": 0.3373,
+      "support_mean": 141
+    },
+    {
+      "evasion": "Explicit",
+      "f1_mean": 0.3675,
+      "support_mean": 23
+    },
+    {
+      "evasion": "Implicit",
+      "f1_mean": 0.3856,
+      "support_mean": 210
+    },
+    {
+      "evasion": "Clarification",
+      "f1_mean": 0.4255,
+      "support_mean": 29
+    },
+    {
+      "evasion": "Claims ignorance",
+      "f1_mean": 0.5048,
+      "support_mean": 18
+    }
+  ],
+  "per_class_detail": {
+    "Explicit": {
+      "precision_mean": 0.328,
+      "recall_mean": 0.4203,
+      "f1_mean": 0.3675,
+      "support_mean": 23
+    },
+    "Claims ignorance": {
+      "precision_mean": 0.4579,
+      "recall_mean": 0.5895,
+      "f1_mean": 0.5048,
+      "support_mean": 18
+    },
+    "Clarification": {
+      "precision_mean": 0.388,
+      "recall_mean": 0.4759,
+      "f1_mean": 0.4255,
+      "support_mean": 29
+    },
+    "Declining to answer": {
+      "precision_mean": 0.235,
+      "recall_mean": 0.3385,
+      "f1_mean": 0.2771,
+      "support_mean": 76
+    },
+    "Dodging": {
+      "precision_mean": 0.3685,
+      "recall_mean": 0.3144,
+      "f1_mean": 0.3373,
+      "support_mean": 141
+    },
+    "Implicit": {
+      "precision_mean": 0.4646,
+      "recall_mean": 0.3298,
+      "f1_mean": 0.3856,
+      "support_mean": 210
+    },
+    "General": {
+      "precision_mean": 0.1993,
+      "recall_mean": 0.2073,
+      "f1_mean": 0.2016,
+      "support_mean": 77
+    },
+    "Deflection": {
+      "precision_mean": 0.2068,
+      "recall_mean": 0.2438,
+      "f1_mean": 0.2231,
+      "support_mean": 97
+    },
+    "Partial/half-answer": {
+      "precision_mean": 0.0677,
+      "recall_mean": 0.0767,
+      "f1_mean": 0.0705,
+      "support_mean": 15
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿序号,问题摘要,回答摘要,真实标签,预测标签,误差类型/原因
+1,In light of the recent political tumult in Greece causing Americans to lose what...,"Well, first of all, if you're talking about the movements of the U.S. stock market, the stock market was down when I fir...",Clear Reply,Ambivalent Reply,标签边界模糊（Clear Reply ↔ Ambivalent）
+2,"What other areas do you believe you're building a record of transformation in, a...","Well, one is to set priorities. That's what I've just done, setting a priority. My message is: We can work together. And...",Clear Reply,Ambivalent Reply,标签边界模糊（Clear Reply ↔ Ambivalent）
+3,Are you prepared to pass on the fate of the war to the next President?...,"David Petraeus, the general on the ground, will be bringing his recommendations back to the Congress on or about Septemb...",Clear Non-Reply,Ambivalent Reply,其他混淆
+4,Assessment of the job performance...,"I don't have any plans to reappoint him because I haven't thought about it. I will now think about it, now that you brou...",Clear Reply,Clear Non-Reply,其他混淆
+5,Why would you agree with Senator McCain or Senator Obama?...,"No, I appreciate you trying to drag me in the '08 race. And this is the first attempt to do so, and I can understand why...",Clear Non-Reply,Ambivalent Reply,隐式回避 / 主题转移
+6, Why would this be a good idea or not?...,"No, I appreciate you trying to drag me in the '08 race. And this is the first attempt to do so, and I can understand why...",Clear Non-Reply,Ambivalent Reply,隐式回避 / 主题转移

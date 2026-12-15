@@ -1,0 +1,26 @@
+{
+  "accuracy": 0.564935064935065,
+  "macro_precision": 0.4494180144020777,
+  "macro_recall": 0.45725465889397693,
+  "macro_f1": 0.4528341729954633,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.26744186046511625,
+      "recall": 0.2911392405063291,
+      "f1": 0.2787878787878788,
+      "support": 79
+    },
+    "Ambivalent Reply": {
+      "precision": 0.7208121827411168,
+      "recall": 0.6893203883495146,
+      "f1": 0.7047146401985112,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.36,
+      "recall": 0.391304347826087,
+      "f1": 0.375,
+      "support": 23
+    }
+  }
+}
